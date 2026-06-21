@@ -1,0 +1,11 @@
+{
+  "name": "@relay-switch/fixture-plugin",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "fixture-plugin": "./dist/main.js"
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "manifestVersion": 1,
+  "id": "relay-switch.fixture-plugin",
+  "name": "Fixture Plugin",
+  "version": "0.1.0",
+  "entry": {
+    "type": "nodePackage",
+    "package": "@relay-switch/fixture-plugin",
+    "version": "0.1.0",
+    "bin": "fixture-plugin",
+    "args": ["serve"]
+  },
+  "contributes": {},
+  "permissions": []
+}
